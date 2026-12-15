@@ -1,0 +1,43 @@
+✔ ignore JSON key order from postgres (1.442095ms)
+✔ reject secret keys and non-project URLs (0.546318ms)
+✔ split task edits merge (1.812048ms)
+✔ delete versus edit stops (0.403612ms)
+✔ rest versus completed stops (0.83563ms)
+✔ separate device without common base asks (0.330267ms)
+✔ simultaneous note edits require review (0.299417ms)
+✔ conditional write rejects stale revision (6.029298ms)
+✔ session refresh uses token without saving password (0.653692ms)
+✔ PC to phone initial download, phone to PC update (33.314385ms)
+✔ offline changes reconcile on reconnect (9.48596ms)
+✔ conflicting edit pauses; explicit cloud choice resolves (7.225305ms)
+✔ an open edit dialog defers pull (6.963091ms)
+✔ empty start and optional catalog (1.259902ms)
+✔ leap year (0.605352ms)
+✔ short month (0.297986ms)
+✔ week starts Monday (0.135517ms)
+✔ range crosses year (0.240173ms)
+✔ December weekdays (0.480646ms)
+✔ no duplicate dates or target overwrite (0.240743ms)
+✔ vacation skips new tasks (0.207459ms)
+✔ partial, full and future time (1.818424ms)
+✔ rest and skipped tasks (0.633912ms)
+✔ progress status (0.204372ms)
+✔ logged time protects task (0.294952ms)
+✔ linked goals ignore other units, future work and milestone credit (0.27012ms)
+✔ manual milestone calculation (0.069528ms)
+✔ JSON round trip (0.771856ms)
+✔ reject duplicate (0.371268ms)
+✔ reject badDate (0.178446ms)
+✔ reject badTarget (0.069101ms)
+✔ reject negativeTime (0.236995ms)
+✔ reject badNotes (0.294811ms)
+✔ reject hiddenWork (0.270095ms)
+✔ offline assets exist (0.815792ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 190.478596
